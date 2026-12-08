@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Experiment artifacts (keep large/private data out of Git)
+input/
+working/
+data/
+datasets/
+outputs/
+outputs_*.zip
+checkpoints/
+cache*/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.csv
+*.parquet
+*.h5
+*.hdf5
